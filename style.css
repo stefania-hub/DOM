@@ -6,3 +6,30 @@
 .green-background{
     background-color: greenyellow;
 }
+
+
+.switch{
+    display:inline block;
+    width: 100px;
+    height: 100px;
+    border: none;
+    background-color: darkslategray;
+    box-shadow: 3px 3px 5px 3px rgba(0, 0, 0, 0.2);
+    display: grid;
+    place-items: center;
+    font-size: 30px;
+    color: white;
+
+}
+
+.on{
+    background-color: chartreuse;
+    color: black;
+    box-shadow: inset 2px 2px 4px 1px rgb(0, 0, 0, 0.2);
+}
+
+.bad{
+    height: 100px ;
+    width:  100px;
+    background-color: red;
+}
